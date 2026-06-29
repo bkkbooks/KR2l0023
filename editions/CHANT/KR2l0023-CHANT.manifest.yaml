@@ -1,0 +1,143 @@
+canonical_identifier: bkk:krp/KR2l0023/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR2l0023/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 漢官六種
+  identifiers:
+    krp: KR2l0023
+  tags:
+    tls-dates: dat05000
+    tls-internal: swl
+    kr-categories: KR2l
+  source:
+    repository: tls-texts
+    path: data/tls/KR2l0023.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR2l0023_001-CHANT.yaml, hash: 'sha256:aeda73647bb2c95fd04aa14ad6d88bc2b2383c7ec8bf50adc1f71c5c0e0b70a6'}
+  - {seq: 2, filename: KR2l0023_002-CHANT.yaml, hash: 'sha256:68f7b80923156ae716c0bfe985bb6ba38f0696ac0b75495c982a12e980c9959a'}
+  - {seq: 3, filename: KR2l0023_003-CHANT.yaml, hash: 'sha256:792d4ba2eac29278395b41fd01e65aab6d3c7c3b73dad0ac383c597c14f98a93'}
+  - {seq: 4, filename: KR2l0023_004-CHANT.yaml, hash: 'sha256:02a29b20d51c3a5f1a2381779c6181a385b0cb4a69431b89c5004c4f69a4ff93'}
+  - {seq: 5, filename: KR2l0023_005-CHANT.yaml, hash: 'sha256:98d232a29741dbe34d4bf4dce6a680ae7c2e723e7ec8ce82034fb16bb14c441d'}
+  - {seq: 6, filename: KR2l0023_006-CHANT.yaml, hash: 'sha256:74214c6d29ccbef41358d43e67fd15250bdf35e60ffd10f2a0b1b45eb2bd3a0e'}
+  - {seq: 7, filename: KR2l0023_007-CHANT.yaml, hash: 'sha256:91bdafe8ca7ab81d1340c42c6dca821b3e35fa62ced971925d88738a88f42e61'}
+  - {seq: 8, filename: KR2l0023_008-CHANT.yaml, hash: 'sha256:d9911de363737aaf1889c10c28572f9b7c31e2b107f921b38ee5e985d1d34f44'}
+  - {seq: 9, filename: KR2l0023_009-CHANT.yaml, hash: 'sha256:54e55d0c51de4a43ac6bc5e676aea3f85fb5ea9389b7028ef844fa8ecdfd62ce'}
+  - {seq: 10, filename: KR2l0023_010-CHANT.yaml, hash: 'sha256:c6a324daa3276e654c5822036a3a5388d52815ad16cc379a80972bde63d28245'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR2l0023_001-CHANT.markers.yaml, hash: 'sha256:91b2c6901401f3e8c04cf16c23aa4a80020277f1239a44d2ba2e3f23ff166e3d'}
+  - {seq: 2, role: markers, filename: assets/KR2l0023_002-CHANT.markers.yaml, hash: 'sha256:09ae0bc324fa12d7b419708b102e1a1c15b36dafa21be79bef2aa30bc2f449b7'}
+  - {seq: 3, role: markers, filename: assets/KR2l0023_003-CHANT.markers.yaml, hash: 'sha256:985af0d6525da1f94bb73742bc16888cae5b225716d2cc536a14f6e95bc68161'}
+  - {seq: 4, role: markers, filename: assets/KR2l0023_004-CHANT.markers.yaml, hash: 'sha256:de8971ae888bc533ccfc7723d21e4f4449ed4bfe88a6a51c3dc75169b8caaf0e'}
+  - {seq: 5, role: markers, filename: assets/KR2l0023_005-CHANT.markers.yaml, hash: 'sha256:82004512cfaa7c5255012974c327993c13753d03499e6ed2313d6167d4abbff1'}
+  - {seq: 6, role: markers, filename: assets/KR2l0023_006-CHANT.markers.yaml, hash: 'sha256:efe5c75dc3a619b479c1f4a2d3ea49dfd142c804eda949d9bc2862b8adb506b2'}
+  - {seq: 7, role: markers, filename: assets/KR2l0023_007-CHANT.markers.yaml, hash: 'sha256:13bb0d3a127b30b2e6048f269e796dbac52c99229da7e22c72c797c4e41b8299'}
+  - {seq: 8, role: markers, filename: assets/KR2l0023_008-CHANT.markers.yaml, hash: 'sha256:5608a817fea6c0bb1d7ea997146f0761892db8bcbc607309c46412e129f64898'}
+  - {seq: 9, role: markers, filename: assets/KR2l0023_009-CHANT.markers.yaml, hash: 'sha256:ca4b701b8fe7e7d7965afad5541f04e838e504006c68d65aad07d5f89cde4020'}
+  - {seq: 10, role: markers, filename: assets/KR2l0023_010-CHANT.markers.yaml, hash: 'sha256:20836f6f3269edf2acb133fcb787bb8cb825815434e095521bc76b15b55a7d59'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR2l0023_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 2174
+  label: 孫星衍輯漢官
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR2l0023_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 4264
+  label: 孫星衍輯漢官解詁
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR2l0023_CHANT_003-1a.1-h
+    span:
+    - body
+    - 0
+    - 8868
+  label: 紀昀輯漢官舊儀
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR2l0023_CHANT_004-1a.1-h
+    span:
+    - body
+    - 0
+    - 13706
+  label: 孫星衍輯漢舊儀
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR2l0023_CHANT_005-1a.1-h
+    span:
+    - body
+    - 0
+    - 56
+  label: 王仁俊輯漢官舊儀
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR2l0023_CHANT_006-1a.1-h
+    span:
+    - body
+    - 0
+    - 382
+  label: 陶宗儀輯漢官儀
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR2l0023_CHANT_007-1a.1-h
+    span:
+    - body
+    - 0
+    - 18729
+  label: 孫星衍輯漢官儀
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR2l0023_CHANT_008-1a.1-h
+    span:
+    - body
+    - 0
+    - 22
+  label: 王仁俊輯漢官儀佚文
+  type: section
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR2l0023_CHANT_009-1a.1-h
+    span:
+    - body
+    - 0
+    - 3735
+  label: 孫星衍輯漢官典職儀式選用
+  type: section
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR2l0023_CHANT_010-1a.1-h
+    span:
+    - body
+    - 0
+    - 953
+  label: 孫星衍輯漢儀
+  type: section
+  level: 1
+hash: sha256:c236d7512f5d59cb75d5f173232a9a414758601a14d6cc53f7e3a96b2a737355

@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2l0023/chant/v1/juan/5
+seq: 5
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 王仁俊輯漢官舊儀開陽門始成未有名夜有一柱來止樓上瑯琊開陽縣上言南門下柱飛去因刻記年月于其門或曰七寶生于酒泉郡稽瑞
+  hash: sha256:faff08cbfef60a321943a57575f9b499dcc5bdc3340e7c3c94704beeb672637f
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR2l0023_CHANT_005-1a.1-h}
+metadata:
+  title: 漢官六種
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR2l0023.xml
+hash: sha256:98d232a29741dbe34d4bf4dce6a680ae7c2e723e7ec8ce82034fb16bb14c441d
